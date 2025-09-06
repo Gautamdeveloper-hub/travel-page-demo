@@ -1,0 +1,149 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKrcLRXuwSZrWvbPCECbabLSQ4PYrElYpXaEaNnP70W0AqjiYWDeQjjQJ8p9P3TbRRtxA&usqp=CAU") no-repeat center center fixed;
+    background-size: cover;
+    /* makes it fit */
+    margin: 0;
+    padding: 0;
+
+}
+
+nav ul {
+
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 12vh;
+    margin: 30px;
+    padding-left: 15vh;
+    font-size: 15px;
+}
+
+ul li {
+    list-style: none;
+    color: rgb(233, 238, 241);
+    cursor: pointer;
+}
+
+nav a {
+    text-decoration: none;
+}
+
+.form-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    gap: 20px;
+    margin-top: -60px;
+}
+
+.search-box {
+    position: relative;
+    width: 250px;
+}
+
+.search-box input {
+    width: 100%;
+    height: 2.5rem;
+    padding-left: 15px;
+    border-radius: 15px;
+    border: none;
+    font-size: 15px;
+}
+
+.search-box i {
+    position: absolute;
+    right: 1px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: gray;
+    cursor: pointer;
+}
+
+.btn {
+    height: 2.5rem;
+    width: 120px;
+    border-radius: 15px;
+    cursor: pointer;
+    background-color: rgb(31, 175, 211);
+    border: none;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background-color: rgb(221, 230, 230);
+}
+
+.btn1 {
+    position: relative;
+    top: 20vh;
+    overflow: hidden;
+    background-color: transparent;
+    color: rgb(7, 5, 5);
+    margin-left:20vh ;
+    border: 2px solid white;
+    padding: 10px 20px;
+    cursor: pointer;
+    z-index: 1;
+    border-radius: 10px;
+}
+
+.btn1::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 0%;
+    background-color: rgb(19, 22, 204); /* Hover color */
+    z-index: -1;
+    transition: height 0.5s ease-in-out;
+}
+
+.btn1:hover::before {
+    height: 100%;
+}
+
+.btn1:hover {
+    color: white; 
+}
+
+
+
+
+
+@media (max-width:1024px) {
+    nav li {
+        gap: 8vh;
+        margin-bottom: 1.2rem;
+    }
+
+}
+
+@media (max-width:700px) {
+
+    .input,
+    nav ul {
+        flex-direction: column;
+        gap: 20px;
+        margin-bottom: 5rem;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
+
+}
+
+@media (max-width:480px) {
+    nav ul {
+        gap: 15px;
+        padding: 5px;
+        margin-bottom: 2rem;
+    }
+
+    nav a {
+        font-size: 12x;
+    }
+
+}
